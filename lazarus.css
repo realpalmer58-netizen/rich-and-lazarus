@@ -1,0 +1,56 @@
+body{
+    background-color: black;
+    text-align: center;
+}
+
+header{
+background-color: rgb(156, 246, 0);
+color: white;
+text-align: center;
+
+   
+}
+
+nav{
+   color:white;
+   padding: 20px;
+   margin-top: 20px;
+}
+
+   u{
+    color:white;
+   }
+
+
+button{
+    border: solid;
+    border-radius:6px;
+    border-color:goldenrod ;
+    border-width: 2px;
+    width: 600px;
+    color:goldenrod ;
+    background-color: black;
+    height: 40px;
+    padding: 10px;
+    margin-bottom: 6px;
+   
+}
+
+button:hover{
+    background-color:#FFA109;
+    color:black;
+     box-shadow: 0 0 20px #FFA109 ;
+               0 0 20px #FFA109;
+               0 0 20px #FFA109;
+}
+
+.download-button{
+    border: none;
+    border-radius:8px;
+    width: 200px;
+    color:white;
+    background-color:rgb(50, 50, 50);
+    height: 45px;
+  padding: 5px;
+  margin-left: 20px;
+}
